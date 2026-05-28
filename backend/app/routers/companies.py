@@ -1,8 +1,8 @@
 from typing import Optional, List
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy.orm import Session
-from backend.app.database import get_db
-from backend.app import schemas, crud, auth
+from app.database import get_db
+from app import schemas, crud, auth
 
 router = APIRouter(prefix="/api/companies", tags=["Companies"])
 

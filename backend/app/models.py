@@ -1,7 +1,7 @@
 from datetime import datetime
 from sqlalchemy import Column, Integer, String, Boolean, ForeignKey, Float, DateTime
 from sqlalchemy.orm import relationship
-from backend.app.database import Base
+from app.database import Base
 
 class User(Base):
     __tablename__ = "users"
