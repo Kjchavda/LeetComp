@@ -1,5 +1,4 @@
-// const BASE_URL = "http://localhost:8000";
-const BASE_URL = "https://leetcomp-dytd.onrender.com/";
+const BASE_URL = (import.meta.env.VITE_API_URL || "https://leetcomp-dytd.onrender.com").replace(/\/$/, "");
 
 const req = async (path, opts = {}) => {
   const r = await fetch(`${BASE_URL}${path}`, {
