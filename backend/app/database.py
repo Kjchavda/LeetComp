@@ -1,6 +1,6 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import declarative_base, sessionmaker
-from app.config import settings
+from backend.app.config import settings
 
 # Create database engine with pool_pre_ping to automatically reconnect if NeonDB drops idle connections
 engine = create_engine(

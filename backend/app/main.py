@@ -1,8 +1,8 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from app.routers import auth, companies, problems, frontend_api
+from backend.app.routers import auth, companies, problems, frontend_api
 
-from app.config import settings
+from backend.app.config import settings
 
 app = FastAPI(
     title="LeetCode Premium Company-wise Questions Tracker API",

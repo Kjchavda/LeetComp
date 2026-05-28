@@ -4,9 +4,9 @@ import bcrypt
 from fastapi import Request, Depends, HTTPException, status
 from jose import JWTError, jwt
 from sqlalchemy.orm import Session
-from app.database import get_db
-from app.config import settings
-from app import models
+from backend.app.database import get_db
+from backend.app.config import settings
+from backend.app import models
 
 # Password Hashing Setup using raw bcrypt (avoids passlib version incompatibility issues)
 def verify_password(plain_password: str, hashed_password: str) -> bool:

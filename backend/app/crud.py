@@ -1,7 +1,7 @@
 from typing import Optional, List
 from sqlalchemy.orm import Session, joinedload, selectinload
 from sqlalchemy import func
-from app import models, schemas, auth
+from backend.app import models, schemas, auth
 
 # --- User & Auth Operations ---
 def get_user_by_email(db: Session, email: str) -> Optional[models.User]:

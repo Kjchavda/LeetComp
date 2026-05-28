@@ -6,9 +6,9 @@ from pydantic import BaseModel
 from sqlalchemy import func, case
 from sqlalchemy.orm import Session
 
-from app import models
-from app.database import get_db
-from app.auth import get_current_user
+from backend.app import models
+from backend.app.database import get_db
+from backend.app.auth import get_current_user
 
 router = APIRouter(tags=["Frontend API"])
 
