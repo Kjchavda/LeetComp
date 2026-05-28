@@ -29,14 +29,16 @@ def login(response: Response, user_in: schemas.UserCreate, db: Session = Depends
     access_token = auth.create_access_token(data={"sub": db_user.email})
     
     # Set HTTP-Only Cookie
-    # Note: In production, you MUST set secure=True so cookies are only sent over HTTPS.
-    # For development, secure=False allows standard localhost HTTP.
+    # Dynamic settings for local development vs cross-site production (Vercel calling Render over HTTPS)
+    from app.config import settings
+    is_prod = "localhost" not in settings.ALLOWED_ORIGINS
+    
     response.set_cookie(
         key="access_token",
         value=access_token,
         httponly=True,
-        secure=False,  # Set to True in production
-        samesite="lax",
+        secure=is_prod,  # True in prod (requires HTTPS)
+        samesite="none" if is_prod else "lax",  # cross-origin prod support
         max_age=86400 * 7,  # 7 days
     )
     
@@ -47,12 +49,15 @@ def login(response: Response, user_in: schemas.UserCreate, db: Session = Depends
 
 @router.post("/logout")
 def logout(response: Response):
+    from app.config import settings
+    is_prod = "localhost" not in settings.ALLOWED_ORIGINS
+    
     # Clear the cookie
     response.delete_cookie(
         key="access_token",
         httponly=True,
-        secure=False,
-        samesite="lax"
+        secure=is_prod,
+        samesite="none" if is_prod else "lax"
     )
     return {"message": "Logged out successfully"}
 

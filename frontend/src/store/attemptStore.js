@@ -37,7 +37,9 @@ export function AttemptProvider({ children }) {
     fetchAttempts()
       .then((data) => dispatch({ type: "BULK_LOAD", payload: data }))
       .catch((err) => {
-        if (err.status === 401) dispatch({ type: "SET_LOGGED_OUT" });
+        console.error("Connection state check failed:", err);
+        // Route to landing page on either 401 Unauthorized or network connection errors
+        dispatch({ type: "SET_LOGGED_OUT" });
       });
   }, []);
 
