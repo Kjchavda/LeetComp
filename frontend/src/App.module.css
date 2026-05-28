@@ -1,0 +1,42 @@
+.shell {
+  display: grid;
+  grid-template-rows: var(--topbar-height) 1fr;
+  grid-template-areas:
+    "topbar topbar"
+    "sidebar main";
+  height: 100vh;           /* total height locked to viewport */
+  overflow: hidden;        /* nothing bleeds out */
+  background: var(--bg-base);
+}
+
+.topbar {
+  grid-area: topbar;
+  z-index: 100;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  overflow-y: auto;
+  z-index: 90;
+}
+
+.main {
+  grid-area: main;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;        /* main itself does not scroll */
+  min-height: 0;           /* critical — allows flex children to shrink */
+  background: var(--bg-base);
+}
+
+.loadingSpinner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--accent);
+  letter-spacing: 1px;
+}

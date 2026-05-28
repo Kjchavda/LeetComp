@@ -1,0 +1,5432 @@
+{
+  "separate-black-and-white-balls": {
+    "questionId": "3195",
+    "title": "Separate Black and White Balls",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
+  },
+  "minimum-operations-to-reduce-an-integer-to-0": {
+    "questionId": "2710",
+    "title": "Minimum Operations to Reduce an Integer to 0",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      }
+    ]
+  },
+  "filling-bookcase-shelves": {
+    "questionId": "1196",
+    "title": "Filling Bookcase Shelves",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "find-the-student-that-will-replace-the-chalk": {
+    "questionId": "2006",
+    "title": "Find the Student that Will Replace the Chalk",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
+  },
+  "check-if-array-pairs-are-divisible-by-k": {
+    "questionId": "1620",
+    "title": "Check If Array Pairs Are Divisible by k",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Counting",
+        "slug": "counting"
+      }
+    ]
+  },
+  "count-univalue-subtrees": {
+    "questionId": "250",
+    "title": "Count Univalue Subtrees",
+    "difficulty": "Medium",
+    "isPaidOnly": true,
+    "topicTags": [
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "binary-tree-cameras": {
+    "questionId": "1008",
+    "title": "Binary Tree Cameras",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "random-pick-with-weight": {
+    "questionId": "912",
+    "title": "Random Pick with Weight",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      },
+      {
+        "name": "Randomized",
+        "slug": "randomized"
+      }
+    ]
+  },
+  "find-the-peaks": {
+    "questionId": "3221",
+    "title": "Find the Peaks",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Enumeration",
+        "slug": "enumeration"
+      }
+    ]
+  },
+  "two-sum": {
+    "questionId": "1",
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      }
+    ]
+  },
+  "add-two-numbers": {
+    "questionId": "2",
+    "title": "Add Two Numbers",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Linked List",
+        "slug": "linked-list"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Recursion",
+        "slug": "recursion"
+      }
+    ]
+  },
+  "longest-substring-without-repeating-characters": {
+    "questionId": "3",
+    "title": "Longest Substring Without Repeating Characters",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Sliding Window",
+        "slug": "sliding-window"
+      }
+    ]
+  },
+  "longest-palindromic-substring": {
+    "questionId": "5",
+    "title": "Longest Palindromic Substring",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "reverse-integer": {
+    "questionId": "7",
+    "title": "Reverse Integer",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      }
+    ]
+  },
+  "palindrome-number": {
+    "questionId": "9",
+    "title": "Palindrome Number",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      }
+    ]
+  },
+  "container-with-most-water": {
+    "questionId": "11",
+    "title": "Container With Most Water",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
+  },
+  "roman-to-integer": {
+    "questionId": "13",
+    "title": "Roman to Integer",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
+  "longest-common-prefix": {
+    "questionId": "14",
+    "title": "Longest Common Prefix",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Trie",
+        "slug": "trie"
+      }
+    ]
+  },
+  "3sum": {
+    "questionId": "15",
+    "title": "3Sum",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "valid-parentheses": {
+    "questionId": "20",
+    "title": "Valid Parentheses",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      }
+    ]
+  },
+  "median-of-two-sorted-arrays": {
+    "questionId": "4",
+    "title": "Median of Two Sorted Arrays",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Divide and Conquer",
+        "slug": "divide-and-conquer"
+      }
+    ]
+  },
+  "remove-duplicates-from-sorted-array": {
+    "questionId": "26",
+    "title": "Remove Duplicates from Sorted Array",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      }
+    ]
+  },
+  "sum-of-values-at-indices-with-k-set-bits": {
+    "questionId": "3093",
+    "title": "Sum of Values at Indices With K Set Bits",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      }
+    ]
+  },
+  "find-first-and-last-position-of-element-in-sorted-array": {
+    "questionId": "34",
+    "title": "Find First and Last Position of Element in Sorted Array",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      }
+    ]
+  },
+  "rotate-image": {
+    "questionId": "48",
+    "title": "Rotate Image",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
+  "maximum-subarray": {
+    "questionId": "53",
+    "title": "Maximum Subarray",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Divide and Conquer",
+        "slug": "divide-and-conquer"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "spiral-matrix": {
+    "questionId": "54",
+    "title": "Spiral Matrix",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
+      }
+    ]
+  },
+  "merge-intervals": {
+    "questionId": "56",
+    "title": "Merge Intervals",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "climbing-stairs": {
+    "questionId": "70",
+    "title": "Climbing Stairs",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Memoization",
+        "slug": "memoization"
+      }
+    ]
+  },
+  "edit-distance": {
+    "questionId": "72",
+    "title": "Edit Distance",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "merge-sorted-array": {
+    "questionId": "88",
+    "title": "Merge Sorted Array",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "maximum-depth-of-binary-tree": {
+    "questionId": "104",
+    "title": "Maximum Depth of Binary Tree",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "pascals-triangle": {
+    "questionId": "118",
+    "title": "Pascal's Triangle",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "best-time-to-buy-and-sell-stock": {
+    "questionId": "121",
+    "title": "Best Time to Buy and Sell Stock",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "valid-palindrome": {
+    "questionId": "125",
+    "title": "Valid Palindrome",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
+  "candy": {
+    "questionId": "135",
+    "title": "Candy",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
+  },
+  "count-tested-devices-after-test-operations": {
+    "questionId": "3220",
+    "title": "Count Tested Devices After Test Operations",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
+      },
+      {
+        "name": "Counting",
+        "slug": "counting"
+      }
+    ]
+  },
+  "reverse-words-in-a-string": {
+    "questionId": "151",
+    "title": "Reverse Words in a String",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
+  "find-subsequence-of-length-k-with-the-largest-sum": {
+    "questionId": "2204",
+    "title": "Find Subsequence of Length K With the Largest Sum",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      }
+    ]
+  },
+  "find-peak-element": {
+    "questionId": "162",
+    "title": "Find Peak Element",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      }
+    ]
+  },
+  "second-highest-salary": {
+    "questionId": "176",
+    "title": "Second Highest Salary",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Database",
+        "slug": "database"
+      }
+    ]
+  },
+  "largest-number": {
+    "questionId": "179",
+    "title": "Largest Number",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "maximum-area-of-longest-diagonal-rectangle": {
+    "questionId": "3251",
+    "title": "Maximum Area of Longest Diagonal Rectangle",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      }
+    ]
+  },
+  "rotate-array": {
+    "questionId": "189",
+    "title": "Rotate Array",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      }
+    ]
+  },
+  "happy-number": {
+    "questionId": "202",
+    "title": "Happy Number",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      }
+    ]
+  },
+  "count-primes": {
+    "questionId": "204",
+    "title": "Count Primes",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Enumeration",
+        "slug": "enumeration"
+      },
+      {
+        "name": "Number Theory",
+        "slug": "number-theory"
+      }
+    ]
+  },
+  "contains-duplicate": {
+    "questionId": "217",
+    "title": "Contains Duplicate",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "product-of-array-except-self": {
+    "questionId": "238",
+    "title": "Product of Array Except Self",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
+  },
+  "ant-on-the-boundary": {
+    "questionId": "3311",
+    "title": "Ant on the Boundary",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
+  },
+  "valid-anagram": {
+    "questionId": "242",
+    "title": "Valid Anagram",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "perfect-squares": {
+    "questionId": "279",
+    "title": "Perfect Squares",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      }
+    ]
+  },
+  "longest-increasing-subsequence": {
+    "questionId": "300",
+    "title": "Longest Increasing Subsequence",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "bulb-switcher": {
+    "questionId": "319",
+    "title": "Bulb Switcher",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Brainteaser",
+        "slug": "brainteaser"
+      }
+    ]
+  },
+  "permutation-difference-between-two-strings": {
+    "questionId": "3412",
+    "title": "Permutation Difference between Two Strings",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
+  "integer-break": {
+    "questionId": "343",
+    "title": "Integer Break",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "perfect-number": {
+    "questionId": "507",
+    "title": "Perfect Number",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      }
+    ]
+  },
+  "delete-and-earn": {
+    "questionId": "740",
+    "title": "Delete and Earn",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "minimum-right-shifts-to-sort-the-array": {
+    "questionId": "3045",
+    "title": "Minimum Right Shifts to Sort the Array",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      }
+    ]
+  },
+  "fibonacci-number": {
+    "questionId": "1013",
+    "title": "Fibonacci Number",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Recursion",
+        "slug": "recursion"
+      },
+      {
+        "name": "Memoization",
+        "slug": "memoization"
+      }
+    ]
+  },
+  "sort-array-by-increasing-frequency": {
+    "questionId": "1741",
+    "title": "Sort Array by Increasing Frequency",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "majority-element": {
+    "questionId": "169",
+    "title": "Majority Element",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Divide and Conquer",
+        "slug": "divide-and-conquer"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      },
+      {
+        "name": "Counting",
+        "slug": "counting"
+      }
+    ]
+  },
+  "house-robber": {
+    "questionId": "198",
+    "title": "House Robber",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "reverse-linked-list": {
+    "questionId": "206",
+    "title": "Reverse Linked List",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Linked List",
+        "slug": "linked-list"
+      },
+      {
+        "name": "Recursion",
+        "slug": "recursion"
+      }
+    ]
+  },
+  "assign-cookies": {
+    "questionId": "455",
+    "title": "Assign Cookies",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "plus-one": {
+    "questionId": "66",
+    "title": "Plus One",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      }
+    ]
+  },
+  "peak-index-in-a-mountain-array": {
+    "questionId": "882",
+    "title": "Peak Index in a Mountain Array",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      }
+    ]
+  },
+  "integer-to-roman": {
+    "questionId": "12",
+    "title": "Integer to Roman",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
+  "next-greater-element-i": {
+    "questionId": "496",
+    "title": "Next Greater Element I",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Monotonic Stack",
+        "slug": "monotonic-stack"
+      }
+    ]
+  },
+  "reverse-vowels-of-a-string": {
+    "questionId": "345",
+    "title": "Reverse Vowels of a String",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
+  "coin-change": {
+    "questionId": "322",
+    "title": "Coin Change",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      }
+    ]
+  },
+  "max-consecutive-ones": {
+    "questionId": "485",
+    "title": "Max Consecutive Ones",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      }
+    ]
+  },
+  "nth-digit": {
+    "questionId": "400",
+    "title": "Nth Digit",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      }
+    ]
+  },
+  "daily-temperatures": {
+    "questionId": "739",
+    "title": "Daily Temperatures",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Monotonic Stack",
+        "slug": "monotonic-stack"
+      }
+    ]
+  },
+  "unique-paths": {
+    "questionId": "62",
+    "title": "Unique Paths",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Combinatorics",
+        "slug": "combinatorics"
+      }
+    ]
+  },
+  "koko-eating-bananas": {
+    "questionId": "907",
+    "title": "Koko Eating Bananas",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      }
+    ]
+  },
+  "kth-largest-element-in-an-array": {
+    "questionId": "215",
+    "title": "Kth Largest Element in an Array",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Divide and Conquer",
+        "slug": "divide-and-conquer"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      },
+      {
+        "name": "Quickselect",
+        "slug": "quickselect"
+      }
+    ]
+  },
+  "find-the-winner-of-the-circular-game": {
+    "questionId": "1951",
+    "title": "Find the Winner of the Circular Game",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Recursion",
+        "slug": "recursion"
+      },
+      {
+        "name": "Queue",
+        "slug": "queue"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
+      }
+    ]
+  },
+  "shortest-palindrome": {
+    "questionId": "214",
+    "title": "Shortest Palindrome",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Rolling Hash",
+        "slug": "rolling-hash"
+      },
+      {
+        "name": "String Matching",
+        "slug": "string-matching"
+      },
+      {
+        "name": "Hash Function",
+        "slug": "hash-function"
+      }
+    ]
+  },
+  "01-matrix": {
+    "questionId": "542",
+    "title": "01 Matrix",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
+  "department-top-three-salaries": {
+    "questionId": "185",
+    "title": "Department Top Three Salaries",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Database",
+        "slug": "database"
+      }
+    ]
+  },
+  "water-bottles": {
+    "questionId": "1642",
+    "title": "Water Bottles",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
+      }
+    ]
+  },
+  "number-of-good-pairs": {
+    "questionId": "1635",
+    "title": "Number of Good Pairs",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Counting",
+        "slug": "counting"
+      }
+    ]
+  },
+  "maximum-width-ramp": {
+    "questionId": "1002",
+    "title": "Maximum Width Ramp",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Monotonic Stack",
+        "slug": "monotonic-stack"
+      }
+    ]
+  },
+  "rising-temperature": {
+    "questionId": "197",
+    "title": "Rising Temperature",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Database",
+        "slug": "database"
+      }
+    ]
+  },
+  "middle-of-the-linked-list": {
+    "questionId": "908",
+    "title": "Middle of the Linked List",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Linked List",
+        "slug": "linked-list"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      }
+    ]
+  },
+  "maximum-number-of-balls-in-a-box": {
+    "questionId": "1844",
+    "title": "Maximum Number of Balls in a Box",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Counting",
+        "slug": "counting"
+      }
+    ]
+  },
+  "letter-combinations-of-a-phone-number": {
+    "questionId": "17",
+    "title": "Letter Combinations of a Phone Number",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Backtracking",
+        "slug": "backtracking"
+      }
+    ]
+  },
+  "contains-duplicate-ii": {
+    "questionId": "219",
+    "title": "Contains Duplicate II",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Sliding Window",
+        "slug": "sliding-window"
+      }
+    ]
+  },
+  "maximum-number-of-moves-in-a-grid": {
+    "questionId": "2794",
+    "title": "Maximum Number of Moves in a Grid",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
+  "find-the-difference": {
+    "questionId": "389",
+    "title": "Find the Difference",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "smallest-divisible-digit-product-i": {
+    "questionId": "3626",
+    "title": "Smallest Divisible Digit Product I",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Enumeration",
+        "slug": "enumeration"
+      }
+    ]
+  },
+  "smallest-divisible-digit-product-ii": {
+    "questionId": "3635",
+    "title": "Smallest Divisible Digit Product II",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Backtracking",
+        "slug": "backtracking"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      },
+      {
+        "name": "Number Theory",
+        "slug": "number-theory"
+      }
+    ]
+  },
+  "string-to-integer-atoi": {
+    "questionId": "8",
+    "title": "String to Integer (atoi)",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
+  "search-insert-position": {
+    "questionId": "35",
+    "title": "Search Insert Position",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      }
+    ]
+  },
+  "find-all-anagrams-in-a-string": {
+    "questionId": "438",
+    "title": "Find All Anagrams in a String",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Sliding Window",
+        "slug": "sliding-window"
+      }
+    ]
+  },
+  "minimum-insertion-steps-to-make-a-string-palindrome": {
+    "questionId": "1437",
+    "title": "Minimum Insertion Steps to Make a String Palindrome",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "single-number": {
+    "questionId": "136",
+    "title": "Single Number",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      }
+    ]
+  },
+  "reverse-string": {
+    "questionId": "344",
+    "title": "Reverse String",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
+  "first-unique-character-in-a-string": {
+    "questionId": "387",
+    "title": "First Unique Character in a String",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Queue",
+        "slug": "queue"
+      },
+      {
+        "name": "Counting",
+        "slug": "counting"
+      }
+    ]
+  },
+  "move-zeroes": {
+    "questionId": "283",
+    "title": "Move Zeroes",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      }
+    ]
+  },
+  "number-of-islands": {
+    "questionId": "200",
+    "title": "Number of Islands",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Union-Find",
+        "slug": "union-find"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
+  "regular-expression-matching": {
+    "questionId": "10",
+    "title": "Regular Expression Matching",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Recursion",
+        "slug": "recursion"
+      }
+    ]
+  },
+  "generate-parentheses": {
+    "questionId": "22",
+    "title": "Generate Parentheses",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Backtracking",
+        "slug": "backtracking"
+      }
+    ]
+  },
+  "palindrome-partitioning": {
+    "questionId": "131",
+    "title": "Palindrome Partitioning",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Backtracking",
+        "slug": "backtracking"
+      }
+    ]
+  },
+  "divide-nodes-into-the-maximum-number-of-groups": {
+    "questionId": "2583",
+    "title": "Divide Nodes Into the Maximum Number of Groups",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Union-Find",
+        "slug": "union-find"
+      },
+      {
+        "name": "Graph Theory",
+        "slug": "graph"
+      }
+    ]
+  },
+  "average-time-of-process-per-machine": {
+    "questionId": "1801",
+    "title": "Average Time of Process per Machine",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Database",
+        "slug": "database"
+      }
+    ]
+  },
+  "remove-nth-node-from-end-of-list": {
+    "questionId": "19",
+    "title": "Remove Nth Node From End of List",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Linked List",
+        "slug": "linked-list"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      }
+    ]
+  },
+  "longest-common-subsequence": {
+    "questionId": "1250",
+    "title": "Longest Common Subsequence",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "nth-highest-salary": {
+    "questionId": "177",
+    "title": "Nth Highest Salary",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Database",
+        "slug": "database"
+      }
+    ]
+  },
+  "intersection-of-two-arrays": {
+    "questionId": "349",
+    "title": "Intersection of Two Arrays",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "reverse-bits": {
+    "questionId": "190",
+    "title": "Reverse Bits",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Divide and Conquer",
+        "slug": "divide-and-conquer"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      }
+    ]
+  },
+  "convert-sorted-array-to-binary-search-tree": {
+    "questionId": "108",
+    "title": "Convert Sorted Array to Binary Search Tree",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Divide and Conquer",
+        "slug": "divide-and-conquer"
+      },
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Binary Search Tree",
+        "slug": "binary-search-tree"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "longest-palindrome": {
+    "questionId": "409",
+    "title": "Longest Palindrome",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
+  },
+  "linked-list-cycle": {
+    "questionId": "141",
+    "title": "Linked List Cycle",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Linked List",
+        "slug": "linked-list"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      }
+    ]
+  },
+  "largest-odd-number-in-string": {
+    "questionId": "2032",
+    "title": "Largest Odd Number in String",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
+  },
+  "sort-characters-by-frequency": {
+    "questionId": "451",
+    "title": "Sort Characters By Frequency",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      },
+      {
+        "name": "Bucket Sort",
+        "slug": "bucket-sort"
+      },
+      {
+        "name": "Counting",
+        "slug": "counting"
+      }
+    ]
+  },
+  "employees-earning-more-than-their-managers": {
+    "questionId": "181",
+    "title": "Employees Earning More Than Their Managers",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Database",
+        "slug": "database"
+      }
+    ]
+  },
+  "find-the-difference-of-two-arrays": {
+    "questionId": "1392",
+    "title": "Find the Difference of Two Arrays",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      }
+    ]
+  },
+  "binary-tree-zigzag-level-order-traversal": {
+    "questionId": "103",
+    "title": "Binary Tree Zigzag Level Order Traversal",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "longest-palindromic-subsequence": {
+    "questionId": "516",
+    "title": "Longest Palindromic Subsequence",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "reverse-string-ii": {
+    "questionId": "541",
+    "title": "Reverse String II",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
+  "rotate-string": {
+    "questionId": "812",
+    "title": "Rotate String",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "String Matching",
+        "slug": "string-matching"
+      }
+    ]
+  },
+  "best-time-to-buy-and-sell-stock-ii": {
+    "questionId": "122",
+    "title": "Best Time to Buy and Sell Stock II",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
+  },
+  "remove-k-digits": {
+    "questionId": "402",
+    "title": "Remove K Digits",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      },
+      {
+        "name": "Monotonic Stack",
+        "slug": "monotonic-stack"
+      }
+    ]
+  },
+  "trapping-rain-water": {
+    "questionId": "42",
+    "title": "Trapping Rain Water",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Monotonic Stack",
+        "slug": "monotonic-stack"
+      }
+    ]
+  },
+  "add-two-integers": {
+    "questionId": "2383",
+    "title": "Add Two Integers",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      }
+    ]
+  },
+  "4sum": {
+    "questionId": "18",
+    "title": "4Sum",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "contiguous-array": {
+    "questionId": "525",
+    "title": "Contiguous Array",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
+  },
+  "longest-valid-parentheses": {
+    "questionId": "32",
+    "title": "Longest Valid Parentheses",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      }
+    ]
+  },
+  "count-partitions-with-even-sum-difference": {
+    "questionId": "3704",
+    "title": "Count Partitions with Even Sum Difference",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
+  },
+  "sum-of-subarray-minimums": {
+    "questionId": "943",
+    "title": "Sum of Subarray Minimums",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Monotonic Stack",
+        "slug": "monotonic-stack"
+      }
+    ]
+  },
+  "sort-an-array": {
+    "questionId": "948",
+    "title": "Sort an Array",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Divide and Conquer",
+        "slug": "divide-and-conquer"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      },
+      {
+        "name": "Merge Sort",
+        "slug": "merge-sort"
+      },
+      {
+        "name": "Bucket Sort",
+        "slug": "bucket-sort"
+      },
+      {
+        "name": "Radix Sort",
+        "slug": "radix-sort"
+      },
+      {
+        "name": "Counting Sort",
+        "slug": "counting-sort"
+      }
+    ]
+  },
+  "word-search": {
+    "questionId": "79",
+    "title": "Word Search",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Backtracking",
+        "slug": "backtracking"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
+  "minimum-number-of-operations-to-have-distinct-elements": {
+    "questionId": "4162",
+    "title": "Minimum Number of Operations to Have Distinct Elements",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      }
+    ]
+  },
+  "powx-n": {
+    "questionId": "50",
+    "title": "Pow(x, n)",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Recursion",
+        "slug": "recursion"
+      }
+    ]
+  },
+  "search-in-rotated-sorted-array-ii": {
+    "questionId": "81",
+    "title": "Search in Rotated Sorted Array II",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      }
+    ]
+  },
+  "rank-scores": {
+    "questionId": "178",
+    "title": "Rank Scores",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Database",
+        "slug": "database"
+      }
+    ]
+  },
+  "rotate-function": {
+    "questionId": "396",
+    "title": "Rotate Function",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "subarray-sum-equals-k": {
+    "questionId": "560",
+    "title": "Subarray Sum Equals K",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
+  },
+  "find-pivot-index": {
+    "questionId": "724",
+    "title": "Find Pivot Index",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
+  },
+  "squares-of-a-sorted-array": {
+    "questionId": "1019",
+    "title": "Squares of a Sorted Array",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "binary-tree-right-side-view": {
+    "questionId": "199",
+    "title": "Binary Tree Right Side View",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "n-queens": {
+    "questionId": "51",
+    "title": "N-Queens",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Backtracking",
+        "slug": "backtracking"
+      }
+    ]
+  },
+  "merge-two-sorted-lists": {
+    "questionId": "21",
+    "title": "Merge Two Sorted Lists",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Linked List",
+        "slug": "linked-list"
+      },
+      {
+        "name": "Recursion",
+        "slug": "recursion"
+      }
+    ]
+  },
+  "maximum-swap": {
+    "questionId": "670",
+    "title": "Maximum Swap",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
+  },
+  "article-views-i": {
+    "questionId": "1258",
+    "title": "Article Views I",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Database",
+        "slug": "database"
+      }
+    ]
+  },
+  "next-permutation": {
+    "questionId": "31",
+    "title": "Next Permutation",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      }
+    ]
+  },
+  "same-tree": {
+    "questionId": "100",
+    "title": "Same Tree",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "search-in-rotated-sorted-array": {
+    "questionId": "33",
+    "title": "Search in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      }
+    ]
+  },
+  "final-value-of-variable-after-performing-operations": {
+    "questionId": "2137",
+    "title": "Final Value of Variable After Performing Operations",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
+      }
+    ]
+  },
+  "merge-operations-to-turn-array-into-a-palindrome": {
+    "questionId": "2565",
+    "title": "Merge Operations to Turn Array Into a Palindrome",
+    "difficulty": "Medium",
+    "isPaidOnly": true,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
+  },
+  "replace-the-substring-for-balanced-string": {
+    "questionId": "1351",
+    "title": "Replace the Substring for Balanced String",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Sliding Window",
+        "slug": "sliding-window"
+      }
+    ]
+  },
+  "remove-duplicates-from-sorted-array-ii": {
+    "questionId": "80",
+    "title": "Remove Duplicates from Sorted Array II",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      }
+    ]
+  },
+  "asteroid-collision": {
+    "questionId": "735",
+    "title": "Asteroid Collision",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
+      }
+    ]
+  },
+  "minimum-jumps-to-reach-home": {
+    "questionId": "1757",
+    "title": "Minimum Jumps to Reach Home",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      }
+    ]
+  },
+  "gas-station": {
+    "questionId": "134",
+    "title": "Gas Station",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
+  },
+  "create-maximum-number": {
+    "questionId": "321",
+    "title": "Create Maximum Number",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      },
+      {
+        "name": "Monotonic Stack",
+        "slug": "monotonic-stack"
+      }
+    ]
+  },
+  "group-anagrams": {
+    "questionId": "49",
+    "title": "Group Anagrams",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "rotate-non-negative-elements": {
+    "questionId": "4171",
+    "title": "Rotate Non Negative Elements",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
+      }
+    ]
+  },
+  "parallel-courses-iii": {
+    "questionId": "2176",
+    "title": "Parallel Courses III",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Graph Theory",
+        "slug": "graph"
+      },
+      {
+        "name": "Topological Sort",
+        "slug": "topological-sort"
+      }
+    ]
+  },
+  "invalid-tweets": {
+    "questionId": "1827",
+    "title": "Invalid Tweets",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Database",
+        "slug": "database"
+      }
+    ]
+  },
+  "fill-missing-data": {
+    "questionId": "3070",
+    "title": "Fill Missing Data",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": []
+  },
+  "count-all-valid-pickup-and-delivery-options": {
+    "questionId": "1461",
+    "title": "Count All Valid Pickup and Delivery Options",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Combinatorics",
+        "slug": "combinatorics"
+      }
+    ]
+  },
+  "game-of-life": {
+    "questionId": "289",
+    "title": "Game of Life",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
+      }
+    ]
+  },
+  "reformat-phone-number": {
+    "questionId": "1812",
+    "title": "Reformat Phone Number",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
+  "decode-string": {
+    "questionId": "394",
+    "title": "Decode String",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Recursion",
+        "slug": "recursion"
+      }
+    ]
+  },
+  "number-of-divisible-triplet-sums": {
+    "questionId": "3254",
+    "title": "Number of Divisible Triplet Sums",
+    "difficulty": "Medium",
+    "isPaidOnly": true,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      }
+    ]
+  },
+  "reverse-nodes-in-k-group": {
+    "questionId": "25",
+    "title": "Reverse Nodes in k-Group",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Linked List",
+        "slug": "linked-list"
+      },
+      {
+        "name": "Recursion",
+        "slug": "recursion"
+      }
+    ]
+  },
+  "remove-element": {
+    "questionId": "27",
+    "title": "Remove Element",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      }
+    ]
+  },
+  "combination-sum-ii": {
+    "questionId": "40",
+    "title": "Combination Sum II",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Backtracking",
+        "slug": "backtracking"
+      }
+    ]
+  },
+  "jump-game-ii": {
+    "questionId": "45",
+    "title": "Jump Game II",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
+  },
+  "jump-game": {
+    "questionId": "55",
+    "title": "Jump Game",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
+  },
+  "sqrtx": {
+    "questionId": "69",
+    "title": "Sqrt(x)",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      }
+    ]
+  },
+  "search-a-2d-matrix": {
+    "questionId": "74",
+    "title": "Search a 2D Matrix",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
+  "sort-colors": {
+    "questionId": "75",
+    "title": "Sort Colors",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "minimum-window-substring": {
+    "questionId": "76",
+    "title": "Minimum Window Substring",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Sliding Window",
+        "slug": "sliding-window"
+      }
+    ]
+  },
+  "remove-duplicates-from-sorted-list": {
+    "questionId": "83",
+    "title": "Remove Duplicates from Sorted List",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Linked List",
+        "slug": "linked-list"
+      }
+    ]
+  },
+  "largest-rectangle-in-histogram": {
+    "questionId": "84",
+    "title": "Largest Rectangle in Histogram",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Monotonic Stack",
+        "slug": "monotonic-stack"
+      }
+    ]
+  },
+  "decode-ways": {
+    "questionId": "91",
+    "title": "Decode Ways",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "restore-ip-addresses": {
+    "questionId": "93",
+    "title": "Restore IP Addresses",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Backtracking",
+        "slug": "backtracking"
+      }
+    ]
+  },
+  "binary-tree-level-order-traversal": {
+    "questionId": "102",
+    "title": "Binary Tree Level Order Traversal",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "construct-binary-tree-from-preorder-and-inorder-traversal": {
+    "questionId": "105",
+    "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Divide and Conquer",
+        "slug": "divide-and-conquer"
+      },
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "word-ladder": {
+    "questionId": "127",
+    "title": "Word Ladder",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      }
+    ]
+  },
+  "longest-consecutive-sequence": {
+    "questionId": "128",
+    "title": "Longest Consecutive Sequence",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Union-Find",
+        "slug": "union-find"
+      }
+    ]
+  },
+  "surrounded-regions": {
+    "questionId": "130",
+    "title": "Surrounded Regions",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Union-Find",
+        "slug": "union-find"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
+  "lru-cache": {
+    "questionId": "146",
+    "title": "LRU Cache",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Linked List",
+        "slug": "linked-list"
+      },
+      {
+        "name": "Design",
+        "slug": "design"
+      },
+      {
+        "name": "Doubly-Linked List",
+        "slug": "doubly-linked-list"
+      }
+    ]
+  },
+  "maximum-product-subarray": {
+    "questionId": "152",
+    "title": "Maximum Product Subarray",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "min-stack": {
+    "questionId": "155",
+    "title": "Min Stack",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Design",
+        "slug": "design"
+      }
+    ]
+  },
+  "two-sum-ii-input-array-is-sorted": {
+    "questionId": "167",
+    "title": "Two Sum II - Input Array Is Sorted",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      }
+    ]
+  },
+  "binary-search-tree-iterator": {
+    "questionId": "173",
+    "title": "Binary Search Tree Iterator",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Design",
+        "slug": "design"
+      },
+      {
+        "name": "Binary Search Tree",
+        "slug": "binary-search-tree"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      },
+      {
+        "name": "Iterator",
+        "slug": "iterator"
+      }
+    ]
+  },
+  "tenth-line": {
+    "questionId": "195",
+    "title": "Tenth Line",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Shell",
+        "slug": "shell"
+      }
+    ]
+  },
+  "course-schedule": {
+    "questionId": "207",
+    "title": "Course Schedule",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Graph Theory",
+        "slug": "graph"
+      },
+      {
+        "name": "Topological Sort",
+        "slug": "topological-sort"
+      }
+    ]
+  },
+  "implement-trie-prefix-tree": {
+    "questionId": "208",
+    "title": "Implement Trie (Prefix Tree)",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Design",
+        "slug": "design"
+      },
+      {
+        "name": "Trie",
+        "slug": "trie"
+      }
+    ]
+  },
+  "basic-calculator-ii": {
+    "questionId": "227",
+    "title": "Basic Calculator II",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      }
+    ]
+  },
+  "lowest-common-ancestor-of-a-binary-tree": {
+    "questionId": "236",
+    "title": "Lowest Common Ancestor of a Binary Tree",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "delete-node-in-a-linked-list": {
+    "questionId": "237",
+    "title": "Delete Node in a Linked List",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Linked List",
+        "slug": "linked-list"
+      }
+    ]
+  },
+  "sliding-window-maximum": {
+    "questionId": "239",
+    "title": "Sliding Window Maximum",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Queue",
+        "slug": "queue"
+      },
+      {
+        "name": "Sliding Window",
+        "slug": "sliding-window"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      },
+      {
+        "name": "Monotonic Queue",
+        "slug": "monotonic-queue"
+      }
+    ]
+  },
+  "meeting-rooms-ii": {
+    "questionId": "253",
+    "title": "Meeting Rooms II",
+    "difficulty": "Medium",
+    "isPaidOnly": true,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
+  },
+  "add-digits": {
+    "questionId": "258",
+    "title": "Add Digits",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
+      },
+      {
+        "name": "Number Theory",
+        "slug": "number-theory"
+      }
+    ]
+  },
+  "missing-number": {
+    "questionId": "268",
+    "title": "Missing Number",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "nim-game": {
+    "questionId": "292",
+    "title": "Nim Game",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Brainteaser",
+        "slug": "brainteaser"
+      },
+      {
+        "name": "Game Theory",
+        "slug": "game-theory"
+      }
+    ]
+  },
+  "top-k-frequent-elements": {
+    "questionId": "347",
+    "title": "Top K Frequent Elements",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Divide and Conquer",
+        "slug": "divide-and-conquer"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      },
+      {
+        "name": "Bucket Sort",
+        "slug": "bucket-sort"
+      },
+      {
+        "name": "Counting",
+        "slug": "counting"
+      },
+      {
+        "name": "Quickselect",
+        "slug": "quickselect"
+      }
+    ]
+  },
+  "pacific-atlantic-water-flow": {
+    "questionId": "417",
+    "title": "Pacific Atlantic Water Flow",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
+  "longest-repeating-character-replacement": {
+    "questionId": "424",
+    "title": "Longest Repeating Character Replacement",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Sliding Window",
+        "slug": "sliding-window"
+      }
+    ]
+  },
+  "single-element-in-a-sorted-array": {
+    "questionId": "540",
+    "title": "Single Element in a Sorted Array",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      }
+    ]
+  },
+  "number-of-provinces": {
+    "questionId": "547",
+    "title": "Number of Provinces",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Union-Find",
+        "slug": "union-find"
+      },
+      {
+        "name": "Graph Theory",
+        "slug": "graph"
+      }
+    ]
+  },
+  "next-greater-element-iii": {
+    "questionId": "556",
+    "title": "Next Greater Element III",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
+  "permutation-in-string": {
+    "questionId": "567",
+    "title": "Permutation in String",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Sliding Window",
+        "slug": "sliding-window"
+      }
+    ]
+  },
+  "find-customer-referee": {
+    "questionId": "584",
+    "title": "Find Customer Referee",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Database",
+        "slug": "database"
+      }
+    ]
+  },
+  "kth-largest-element-in-a-stream": {
+    "questionId": "789",
+    "title": "Kth Largest Element in a Stream",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Design",
+        "slug": "design"
+      },
+      {
+        "name": "Binary Search Tree",
+        "slug": "binary-search-tree"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      },
+      {
+        "name": "Data Stream",
+        "slug": "data-stream"
+      }
+    ]
+  },
+  "preimage-size-of-factorial-zeroes-function": {
+    "questionId": "809",
+    "title": "Preimage Size of Factorial Zeroes Function",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      }
+    ]
+  },
+  "number-of-subarrays-with-bounded-maximum": {
+    "questionId": "811",
+    "title": "Number of Subarrays with Bounded Maximum",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      }
+    ]
+  },
+  "shortest-path-to-get-all-keys": {
+    "questionId": "895",
+    "title": "Shortest Path to Get All Keys",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
+  "fruit-into-baskets": {
+    "questionId": "940",
+    "title": "Fruit Into Baskets",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Sliding Window",
+        "slug": "sliding-window"
+      }
+    ]
+  },
+  "smallest-range-i": {
+    "questionId": "944",
+    "title": "Smallest Range I",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      }
+    ]
+  },
+  "smallest-range-ii": {
+    "questionId": "946",
+    "title": "Smallest Range II",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "cousins-in-binary-tree": {
+    "questionId": "1035",
+    "title": "Cousins in Binary Tree",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "rotting-oranges": {
+    "questionId": "1036",
+    "title": "Rotting Oranges",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
+  "reverse-substrings-between-each-pair-of-parentheses": {
+    "questionId": "1298",
+    "title": "Reverse Substrings Between Each Pair of Parentheses",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      }
+    ]
+  },
+  "count-ways-to-build-rooms-in-an-ant-colony": {
+    "questionId": "1313",
+    "title": "Count Ways to Build Rooms in an Ant Colony",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Graph Theory",
+        "slug": "graph"
+      },
+      {
+        "name": "Topological Sort",
+        "slug": "topological-sort"
+      },
+      {
+        "name": "Combinatorics",
+        "slug": "combinatorics"
+      }
+    ]
+  },
+  "search-suggestions-system": {
+    "questionId": "1397",
+    "title": "Search Suggestions System",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Trie",
+        "slug": "trie"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      }
+    ]
+  },
+  "customer-who-visited-but-did-not-make-any-transactions": {
+    "questionId": "1724",
+    "title": "Customer Who Visited but Did Not Make Any Transactions",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Database",
+        "slug": "database"
+      }
+    ]
+  },
+  "sum-of-all-subset-xor-totals": {
+    "questionId": "1993",
+    "title": "Sum of All Subset XOR Totals",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Backtracking",
+        "slug": "backtracking"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      },
+      {
+        "name": "Combinatorics",
+        "slug": "combinatorics"
+      },
+      {
+        "name": "Enumeration",
+        "slug": "enumeration"
+      }
+    ]
+  },
+  "plates-between-candles": {
+    "questionId": "2165",
+    "title": "Plates Between Candles",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
+  },
+  "choose-numbers-from-two-arrays-in-range": {
+    "questionId": "2282",
+    "title": "Choose Numbers From Two Arrays in Range",
+    "difficulty": "Hard",
+    "isPaidOnly": true,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "number-of-increasing-paths-in-a-grid": {
+    "questionId": "2409",
+    "title": "Number of Increasing Paths in a Grid",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Graph Theory",
+        "slug": "graph"
+      },
+      {
+        "name": "Topological Sort",
+        "slug": "topological-sort"
+      },
+      {
+        "name": "Memoization",
+        "slug": "memoization"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
+  "amount-of-time-for-binary-tree-to-be-infected": {
+    "questionId": "2461",
+    "title": "Amount of Time for Binary Tree to Be Infected",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "divide-intervals-into-minimum-number-of-groups": {
+    "questionId": "2488",
+    "title": "Divide Intervals Into Minimum Number of Groups",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
+  },
+  "minimize-xor": {
+    "questionId": "2509",
+    "title": "Minimize XOR",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      }
+    ]
+  },
+  "to-be-or-not-to-be": {
+    "questionId": "2813",
+    "title": "To Be Or Not To Be",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": []
+  },
+  "minimizing-array-after-replacing-pairs-with-their-product": {
+    "questionId": "3177",
+    "title": "Minimizing Array After Replacing Pairs With Their Product",
+    "difficulty": "Medium",
+    "isPaidOnly": true,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
+  },
+  "count-subarrays-where-max-element-appears-at-least-k-times": {
+    "questionId": "3213",
+    "title": "Count Subarrays Where Max Element Appears at Least K Times",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Sliding Window",
+        "slug": "sliding-window"
+      }
+    ]
+  },
+  "bitwise-or-of-adjacent-elements": {
+    "questionId": "3472",
+    "title": "Bitwise OR of Adjacent Elements",
+    "difficulty": "Easy",
+    "isPaidOnly": true,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      }
+    ]
+  },
+  "minimum-swaps-to-group-all-1s-together-ii": {
+    "questionId": "2255",
+    "title": "Minimum Swaps to Group All 1's Together II",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Sliding Window",
+        "slug": "sliding-window"
+      }
+    ]
+  },
+  "minimum-processing-time": {
+    "questionId": "3151",
+    "title": "Minimum Processing Time",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "count-pairs-of-similar-strings": {
+    "questionId": "2594",
+    "title": "Count Pairs Of Similar Strings",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      },
+      {
+        "name": "Counting",
+        "slug": "counting"
+      }
+    ]
+  },
+  "basic-calculator": {
+    "questionId": "224",
+    "title": "Basic Calculator",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Recursion",
+        "slug": "recursion"
+      }
+    ]
+  },
+  "range-sum-query-mutable": {
+    "questionId": "307",
+    "title": "Range Sum Query - Mutable",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Divide and Conquer",
+        "slug": "divide-and-conquer"
+      },
+      {
+        "name": "Design",
+        "slug": "design"
+      },
+      {
+        "name": "Binary Indexed Tree",
+        "slug": "binary-indexed-tree"
+      },
+      {
+        "name": "Segment Tree",
+        "slug": "segment-tree"
+      }
+    ]
+  },
+  "shopping-offers": {
+    "questionId": "638",
+    "title": "Shopping Offers",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Backtracking",
+        "slug": "backtracking"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      },
+      {
+        "name": "Memoization",
+        "slug": "memoization"
+      },
+      {
+        "name": "Bitmask",
+        "slug": "bitmask"
+      }
+    ]
+  },
+  "top-k-frequent-words": {
+    "questionId": "692",
+    "title": "Top K Frequent Words",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Trie",
+        "slug": "trie"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      },
+      {
+        "name": "Bucket Sort",
+        "slug": "bucket-sort"
+      },
+      {
+        "name": "Counting",
+        "slug": "counting"
+      }
+    ]
+  },
+  "split-the-array": {
+    "questionId": "3324",
+    "title": "Split the Array",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Counting",
+        "slug": "counting"
+      }
+    ]
+  },
+  "longest-increasing-path-in-a-matrix": {
+    "questionId": "329",
+    "title": "Longest Increasing Path in a Matrix",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Graph Theory",
+        "slug": "graph"
+      },
+      {
+        "name": "Topological Sort",
+        "slug": "topological-sort"
+      },
+      {
+        "name": "Memoization",
+        "slug": "memoization"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
+  "design-twitter": {
+    "questionId": "355",
+    "title": "Design Twitter",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Linked List",
+        "slug": "linked-list"
+      },
+      {
+        "name": "Design",
+        "slug": "design"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      }
+    ]
+  },
+  "shortest-path-in-a-grid-with-obstacles-elimination": {
+    "questionId": "1414",
+    "title": "Shortest Path in a Grid with Obstacles Elimination",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
+  "increment-submatrices-by-one": {
+    "questionId": "2625",
+    "title": "Increment Submatrices by One",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
+  },
+  "special-binary-string": {
+    "questionId": "763",
+    "title": "Special Binary String",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Divide and Conquer",
+        "slug": "divide-and-conquer"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "max-consecutive-ones-iii": {
+    "questionId": "1046",
+    "title": "Max Consecutive Ones III",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Sliding Window",
+        "slug": "sliding-window"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
+  },
+  "count-complete-tree-nodes": {
+    "questionId": "222",
+    "title": "Count Complete Tree Nodes",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      },
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "threshold-majority-queries": {
+    "questionId": "3955",
+    "title": "Threshold Majority Queries",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Divide and Conquer",
+        "slug": "divide-and-conquer"
+      },
+      {
+        "name": "Counting",
+        "slug": "counting"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
+  },
+  "trim-a-binary-search-tree": {
+    "questionId": "669",
+    "title": "Trim a Binary Search Tree",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Binary Search Tree",
+        "slug": "binary-search-tree"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "validate-ip-address": {
+    "questionId": "468",
+    "title": "Validate IP Address",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
+  "largest-combination-with-bitwise-and-greater-than-zero": {
+    "questionId": "2356",
+    "title": "Largest Combination With Bitwise AND Greater Than Zero",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      },
+      {
+        "name": "Counting",
+        "slug": "counting"
+      }
+    ]
+  },
+  "boundary-of-binary-tree": {
+    "questionId": "545",
+    "title": "Boundary of Binary Tree",
+    "difficulty": "Medium",
+    "isPaidOnly": true,
+    "topicTags": [
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "unit-conversion-i": {
+    "questionId": "3729",
+    "title": "Unit Conversion I",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Graph Theory",
+        "slug": "graph"
+      }
+    ]
+  },
+  "nested-list-weight-sum": {
+    "questionId": "339",
+    "title": "Nested List Weight Sum",
+    "difficulty": "Medium",
+    "isPaidOnly": true,
+    "topicTags": [
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      }
+    ]
+  },
+  "reformat-date": {
+    "questionId": "1283",
+    "title": "Reformat Date",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
+  "minimum-number-of-swaps-to-make-the-string-balanced": {
+    "questionId": "2095",
+    "title": "Minimum Number of Swaps to Make the String Balanced",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
+  },
+  "minimum-moves-to-equal-array-elements-iii": {
+    "questionId": "4116",
+    "title": "Minimum Moves to Equal Array Elements III",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      }
+    ]
+  },
+  "maximum-profit-from-trading-stocks": {
+    "questionId": "2426",
+    "title": "Maximum Profit From Trading Stocks",
+    "difficulty": "Medium",
+    "isPaidOnly": true,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "counting-bits": {
+    "questionId": "338",
+    "title": "Counting Bits",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      }
+    ]
+  },
+  "is-subsequence": {
+    "questionId": "392",
+    "title": "Is Subsequence",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "heaters": {
+    "questionId": "475",
+    "title": "Heaters",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
+  "reconstruct-itinerary": {
+    "questionId": "332",
+    "title": "Reconstruct Itinerary",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Graph Theory",
+        "slug": "graph"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      },
+      {
+        "name": "Eulerian Circuit",
+        "slug": "eulerian-circuit"
+      }
+    ]
+  },
+  "binary-tree-maximum-path-sum": {
+    "questionId": "124",
+    "title": "Binary Tree Maximum Path Sum",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      }
+    ]
+  },
+  "add-binary": {
+    "questionId": "67",
+    "title": "Add Binary",
+    "difficulty": "Easy",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
+      }
+    ]
+  },
+  "minimum-number-of-days-to-make-m-bouquets": {
+    "questionId": "1605",
+    "title": "Minimum Number of Days to Make m Bouquets",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      }
+    ]
+  },
+  "minimum-cost-for-tickets": {
+    "questionId": "1025",
+    "title": "Minimum Cost For Tickets",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "spiral-matrix-ii": {
+    "questionId": "59",
+    "title": "Spiral Matrix II",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
+      }
+    ]
+  },
+  "flatten-nested-list-iterator": {
+    "questionId": "341",
+    "title": "Flatten Nested List Iterator",
+    "difficulty": "Medium",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Design",
+        "slug": "design"
+      },
+      {
+        "name": "Queue",
+        "slug": "queue"
+      },
+      {
+        "name": "Iterator",
+        "slug": "iterator"
+      }
+    ]
+  },
+  "minimum-number-of-taps-to-open-to-water-a-garden": {
+    "questionId": "1451",
+    "title": "Minimum Number of Taps to Open to Water a Garden",
+    "difficulty": "Hard",
+    "isPaidOnly": false,
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
+  }
+}
