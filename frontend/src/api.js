@@ -9,7 +9,7 @@ const req = async (path, opts = {}) => {
     const err = new Error(`API error ${r.status}`);
     err.status = r.status;
     throw err;
-  }
+  } 
   return r.json();
 };
 
