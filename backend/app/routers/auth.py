@@ -30,8 +30,8 @@ def login(response: Response, user_in: schemas.UserCreate, db: Session = Depends
     
     # Set HTTP-Only Cookie
     # Dynamic settings for local development vs cross-site production (Vercel calling Render over HTTPS)
-    from app.config import settings
-    is_prod = "localhost" not in settings.ALLOWED_ORIGINS
+    import os
+    is_prod = os.environ.get("RENDER") == "true" or os.environ.get("ENV") == "production"
     
     response.set_cookie(
         key="access_token",
@@ -49,8 +49,8 @@ def login(response: Response, user_in: schemas.UserCreate, db: Session = Depends
 
 @router.post("/logout")
 def logout(response: Response):
-    from app.config import settings
-    is_prod = "localhost" not in settings.ALLOWED_ORIGINS
+    import os
+    is_prod = os.environ.get("RENDER") == "true" or os.environ.get("ENV") == "production"
     
     # Clear the cookie
     response.delete_cookie(
